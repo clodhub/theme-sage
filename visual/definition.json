@@ -1,0 +1,28 @@
+{
+  "id": "com.clodhub.theme-sage",
+  "name": "Sage theme",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/theme-sage",
+  "version": "0.1.0",
+  "ports": [
+    {
+      "id": "theme",
+      "name": "Theme",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/theme",
+      "version": "2.0.0"
+    }
+  ],
+  "settings": [
+    {
+      "id": "primaryColour",
+      "name": "Primarycolour",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "default": "none"
+    }
+  ]
+}
